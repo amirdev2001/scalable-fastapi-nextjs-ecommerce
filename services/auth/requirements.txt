@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+pydantic
+python-jose
+passlib[bcrypt]
+aiokafka
+redis
+python-dotenv
+email-validator
